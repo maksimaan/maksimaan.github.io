@@ -43,9 +43,12 @@ lending-page/
 ├── assets/
 │   ├── favicon-32.png
 │   ├── apple-touch-icon.png
-│   └── profile.svg
-└── content/
-    └── profile_image.jpg
+│   ├── fonts.css
+│   └── fonts/
+├── content/
+│   ├── profile_image.jpg
+│   └── profile_image.webp
+└── privacy.html
 ```
 
 ## Run locally on macOS
