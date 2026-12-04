@@ -469,3 +469,76 @@ a.event-link:focus-visible {
   color: var(--text);
   opacity: 1;
 }
+
+/* Footer links */
+.footer-links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 3px;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--text);
+}
+
+/* Privacy page */
+.doc {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 44px 24px 24px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+  animation: rise 0.5s ease both;
+}
+
+.doc .back {
+  position: absolute;
+  top: 12px;
+  left: 18px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.doc .back:hover { color: var(--text); }
+
+.doc h1 {
+  font-size: clamp(1.6rem, 5vw, 2rem);
+  margin-bottom: 4px;
+}
+
+.doc .updated {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-bottom: 18px;
+}
+
+.doc h2 {
+  font-size: 1rem;
+  margin: 20px 0 6px;
+}
+
+.doc p,
+.doc li {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.doc ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+.doc a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

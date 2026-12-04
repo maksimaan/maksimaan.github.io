@@ -1,5 +1,8 @@
 const I18N = {
   en: {
+    privacyLink: "Privacy",
+    privacyTitle: "Privacy Policy | Maksim Aan",
+    back: "← Back",
     title: "Maksim Aan | Photographer & Content Creator",
     eyebrow: "Photographer | Content Creator",
     tagline: "Visual stories. Real moments. Timeless frames.",
@@ -15,6 +18,9 @@ const I18N = {
     thanks: "Thank you for visiting and supporting my work.",
   },
   et: {
+    privacyLink: "Privaatsus",
+    privacyTitle: "Privaatsuspoliitika | Maksim Aan",
+    back: "← Tagasi",
     title: "Maksim Aan | Fotograaf ja sisulooja",
     eyebrow: "Fotograaf | Sisulooja",
     tagline: "Visuaalsed lood. Ehtsad hetked. Ajatud kaadrid.",
@@ -30,6 +36,9 @@ const I18N = {
     thanks: "Aitäh külastamast ja minu töö toetamast.",
   },
   ru: {
+    privacyLink: "Конфиденциальность",
+    privacyTitle: "Политика конфиденциальности | Maksim Aan",
+    back: "← Назад",
     title: "Максим Аан | Фотограф и автор контента",
     eyebrow: "Фотограф | Автор контента",
     tagline: "Визуальные истории. Настоящие моменты. Вечные кадры.",
@@ -59,7 +68,11 @@ function pickLang() {
 function applyLang(lang) {
   const dict = I18N[lang];
   document.documentElement.lang = lang;
-  document.title = dict.title;
+  const titleKey = document.body.dataset.titleKey || "title";
+  document.title = dict[titleKey];
+  document.querySelectorAll("[data-lang-block]").forEach((el) => {
+    el.hidden = el.dataset.langBlock !== lang;
+  });
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const text = dict[el.dataset.i18n];
     if (text) el.textContent = text;
