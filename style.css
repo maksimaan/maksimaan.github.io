@@ -8,8 +8,60 @@
   --accent: #111111;
   --accent-strong: #1d1d1d;
   --shadow: rgba(0, 0, 0, 0.08);
-  --border: rgba(17, 17, 17, 0.12);
-  --ring: rgba(17, 17, 17, 0.18);
+  --border: rgba(var(--ink), 0.12);
+  --ring: rgba(var(--ink), 0.18);
+  --ink: 17, 17, 17;
+  --surface: rgba(255, 255, 255, 0.7);
+  --bg-top: #f7f7f5;
+  --bg-bottom: #eeeeeb;
+  color-scheme: light dark;
+}
+
+/* Automatic dark mode: follows the PC / phone system setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111112;
+    --bg-soft: #18181a;
+    --panel: #1c1c1e;
+    --panel-strong: #232326;
+    --text: #f2f2f0;
+    --muted: #a6a6a3;
+    --accent: #f2f2f0;
+    --accent-strong: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.4);
+    --ink: 242, 242, 240;
+    --border: rgba(var(--ink), 0.12);
+    --ring: rgba(var(--ink), 0.24);
+    --surface: rgba(30, 30, 32, 0.72);
+    --bg-top: #151517;
+    --bg-bottom: #0c0c0d;
+  }
+}
+
+/* Entrance animation */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hero-inner,
+.cta-grid > *,
+.footer {
+  animation: rise 0.5s ease both;
+}
+.cta-grid > :nth-child(1) { animation-delay: 0.08s; }
+.cta-grid > :nth-child(2) { animation-delay: 0.16s; }
+.cta-grid > :nth-child(3) { animation-delay: 0.24s; }
+.footer { animation-delay: 0.32s; }
+
+.card-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 * {
@@ -24,7 +76,7 @@ body {
   margin: 0;
   font-family: "Inter", "Segoe UI", sans-serif;
   background:
-    linear-gradient(180deg, #f7f7f5 0%, #eeeeeb 100%);
+    linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
   color: var(--text);
   line-height: 1.6;
   min-height: 100vh;
@@ -67,7 +119,7 @@ select {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 24px;
   padding: 24px 20px 18px;
@@ -95,8 +147,8 @@ select {
   width: 110px;
   height: 110px;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(17, 17, 17, 0.05), rgba(17, 17, 17, 0.02));
-  border: 2px solid rgba(17, 17, 17, 0.1);
+  background: linear-gradient(135deg, rgba(var(--ink), 0.05), rgba(var(--ink), 0.02));
+  border: 2px solid rgba(var(--ink), 0.1);
   object-fit: cover;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
@@ -112,7 +164,7 @@ select {
 
 .eyebrow {
   margin: 0;
-  color: rgba(17, 17, 17, 0.72);
+  color: rgba(var(--ink), 0.72);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -158,7 +210,7 @@ h1 {
   min-height: 74px;
   padding: 16px 18px;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--surface);
   border-radius: 16px;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
@@ -167,7 +219,7 @@ h1 {
 .action-card:hover,
 .action-card:focus-visible {
   transform: translateY(-2px);
-  border-color: rgba(17, 17, 17, 0.18);
+  border-color: rgba(var(--ink), 0.18);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
 }
 
@@ -178,8 +230,8 @@ h1 {
   align-items: center;
   justify-content: center;
   border-radius: 12px;
-  background: rgba(17, 17, 17, 0.04);
-  border: 1px solid rgba(17, 17, 17, 0.07);
+  background: rgba(var(--ink), 0.04);
+  border: 1px solid rgba(var(--ink), 0.07);
   font-size: 1.4rem;
   flex-shrink: 0;
 }
@@ -207,7 +259,7 @@ h1 {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: rgba(17, 17, 17, 0.02);
+  background: rgba(var(--ink), 0.02);
   border: 1px solid var(--border);
   transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
 }
@@ -215,8 +267,8 @@ h1 {
 .social-link:hover,
 .social-link:focus-visible {
   transform: translateY(-2px);
-  border-color: rgba(17, 17, 17, 0.18);
-  background: rgba(17, 17, 17, 0.04);
+  border-color: rgba(var(--ink), 0.18);
+  background: rgba(var(--ink), 0.04);
 }
 
 .social-link svg {
@@ -342,8 +394,8 @@ a:focus-visible {
   gap: 12px;
   padding: 12px 14px;
   border-radius: 12px;
-  border: 1px solid rgba(17, 17, 17, 0.08);
-  background: rgba(17, 17, 17, 0.03);
+  border: 1px solid rgba(var(--ink), 0.08);
+  background: rgba(var(--ink), 0.03);
   font-size: 0.92rem;
   font-weight: 600;
   transition: background 0.2s ease, border-color 0.2s ease;
@@ -351,8 +403,8 @@ a:focus-visible {
 
 a.event-link:hover,
 a.event-link:focus-visible {
-  background: rgba(17, 17, 17, 0.07);
-  border-color: rgba(17, 17, 17, 0.16);
+  background: rgba(var(--ink), 0.07);
+  border-color: rgba(var(--ink), 0.16);
 }
 
 .event-link.is-disabled {
@@ -382,4 +434,38 @@ a.event-link:focus-visible {
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--muted);
+}
+
+/* Language switcher */
+.lang-switch {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  z-index: 2;
+  display: flex;
+  gap: 2px;
+}
+
+.lang-switch button {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  opacity: 0.55;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button:hover,
+.lang-switch button:focus-visible {
+  opacity: 1;
+}
+
+.lang-switch button[aria-pressed="true"] {
+  color: var(--text);
+  opacity: 1;
 }

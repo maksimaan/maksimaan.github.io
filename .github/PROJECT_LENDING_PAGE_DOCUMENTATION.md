@@ -123,6 +123,6 @@ PERFORMANCE
 
 DEPLOYMENT
 The project must work immediately when uploaded to a GitHub Pages repository and accessed through:
-https://nohead13.github.io/nohead13.github.io/
+https://maksimaan.github.io/
 
 The generated code should be production-ready and require no additional setup.

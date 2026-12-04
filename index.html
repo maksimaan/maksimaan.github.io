@@ -2,18 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Maksim Aan | Photographer & Content Creator</title>
     <meta
       name="description"
       content="Visual storytelling, photography, and memorable moments from Maksim Aan. Discover the gallery, join the Telegram channel, order event images, and support future projects."
     />
-    <meta
-      name="keywords"
-      content="photographer, content creator, event photography, gallery, telegram, support photography"
-    />
     <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f5f5f3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111112" media="(prefers-color-scheme: dark)" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Maksim Aan",
+        "jobTitle": "Photographer",
+        "url": "https://maksimaan.github.io/",
+        "image": "https://maksimaan.github.io/content/profile_image.jpg",
+        "sameAs": [
+          "https://www.instagram.com/maksimaan",
+          "https://t.me/MaksimAan",
+          "https://www.facebook.com/maksim.aan/",
+          "https://youtube.com/@maksimaan",
+          "https://www.tiktok.com/@maksimaan"
+        ]
+      }
+    </script>
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Maksim Aan | Photographer & Content Creator" />
@@ -21,8 +36,8 @@
       property="og:description"
       content="Visual storytelling, photography, and memorable moments from Maksim Aan."
     />
-    <meta property="og:image" content="https://nohead13.github.io/content/profile_image.jpg" />
-    <meta property="og:url" content="https://nohead13.github.io/" />
+    <meta property="og:image" content="https://maksimaan.github.io/content/profile_image.jpg" />
+    <meta property="og:url" content="https://maksimaan.github.io/" />
     <meta property="og:site_name" content="Maksim Aan" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -31,24 +46,30 @@
       name="twitter:description"
       content="Visual storytelling, photography, and memorable moments from Maksim Aan."
     />
-    <meta name="twitter:image" content="https://nohead13.github.io/content/profile_image.jpg" />
+    <meta name="twitter:image" content="https://maksimaan.github.io/content/profile_image.jpg" />
 
-    <link rel="canonical" href="https://nohead13.github.io/" />
+    <link rel="canonical" href="https://maksimaan.github.io/" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="alternate" hreflang="en" href="https://maksimaan.github.io/?lang=en" />
+    <link rel="alternate" hreflang="et" href="https://maksimaan.github.io/?lang=et" />
+    <link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/?lang=ru" />
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/fonts.css?v=1" />
+    <link rel="stylesheet" href="style.css?v=5" />
   </head>
   <body>
     <div class="page-shell">
       <header class="hero section">
         <div class="hero-inner premium-hero">
+          <nav class="lang-switch" aria-label="Language">
+            <button type="button" data-lang="en" lang="en">EN</button>
+            <button type="button" data-lang="et" lang="et">ET</button>
+            <button type="button" data-lang="ru" lang="ru">RU</button>
+          </nav>
           <div class="profile-wrap">
+            <picture>
+            <source srcset="content/profile_image.webp" type="image/webp" />
             <img
               src="content/profile_image.jpg"
               alt="Maksim Aan profile portrait"
@@ -56,15 +77,15 @@
               width="220"
               height="220"
               loading="eager"
+              fetchpriority="high"
             />
+            </picture>
           </div>
 
           <div class="hero-copy">
-            <p class="eyebrow">Photographer | Content Creator</p>
+            <p class="eyebrow" data-i18n="eyebrow">Photographer | Content Creator</p>
             <h1>Maksim Aan</h1>
-            <p class="tagline">
-              Visual stories. Real moments. Timeless frames.
-            </p>
+            <p class="tagline" data-i18n="tagline">Visual stories. Real moments. Timeless frames.</p>
             <div class="hero-actions">
               <a href="https://www.instagram.com/maksimaan" class="social-link icon-only" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5Zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5Zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25Z"/></svg>
@@ -90,10 +111,10 @@
         <section class="cta-grid section" aria-label="Main action links">
           <div class="action-card action-dropdown">
             <div class="dropdown-head">
-              <div class="card-icon" aria-hidden="true">📸</div>
+              <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
               <div class="card-text">
-                <h2>Shop & Gallery</h2>
-                <p>Browse and purchase photos.</p>
+                <h2 data-i18n="shopTitle">Shop &amp; Gallery</h2>
+                <p data-i18n="shopText">Browse and purchase photos.</p>
               </div>
             </div>
             <ul class="event-list">
@@ -105,7 +126,7 @@
               </li>
               <li>
                 <a class="event-link event-link-muted" href="https://maksimaan.pixieset.com" target="_blank" rel="noopener noreferrer">
-                  <span>All galleries</span>
+                  <span data-i18n="allGalleries">All galleries</span>
                   <span class="event-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
@@ -114,22 +135,22 @@
 
           <div class="action-card action-dropdown">
             <div class="dropdown-head">
-              <div class="card-icon" aria-hidden="true">🎉</div>
+              <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
               <div class="card-text">
-                <h2>Ordering Event Photography</h2>
-                <p>Choose an upcoming competition to order photos.</p>
+                <h2 data-i18n="orderTitle">Ordering Event Photography</h2>
+                <p data-i18n="orderText">Choose an upcoming competition to order photos.</p>
               </div>
             </div>
             <ul class="event-list">
               <li>
                 <a class="event-link" href="https://forms.gle/NXjqBRp3wDQ27Rh27" target="_blank" rel="noopener noreferrer">
-                  <span class="event-info"><span>OLYMPIC WINTER CUP 2026</span> <span class="event-date">4–6 December 2026, Tallinn</span></span>
+                  <span class="event-info"><span>OLYMPIC WINTER CUP 2026</span> <span class="event-date" data-i18n="owcDate">4–6 December 2026, Tallinn</span></span>
                   <span class="event-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
               <li>
                 <a class="event-link event-link-muted" href="mailto:orderfrommaksim@gmail.com?subject=Ordering%20Event%20Photos">
-                  <span>Other event? Email me</span>
+                  <span data-i18n="otherEvent">Other event? Email me</span>
                   <span class="event-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
@@ -137,10 +158,10 @@
           </div>
 
           <a class="action-card" href="https://www.paypal.com/ncp/payment/33QNDNWEHZUZW" target="_blank" rel="noopener noreferrer">
-            <div class="card-icon" aria-hidden="true">❤️</div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>
             <div class="card-text">
-              <h2>Support My Work</h2>
-              <p>Help fund future photography projects.</p>
+              <h2 data-i18n="supportTitle">Support My Work</h2>
+              <p data-i18n="supportText">Help fund future photography projects.</p>
             </div>
           </a>
         </section>
@@ -148,13 +169,13 @@
       </main>
 
       <footer class="footer section">
-        <p>Thank you for visiting and supporting my work.</p>
+        <p data-i18n="thanks">Thank you for visiting and supporting my work.</p>
         <div class="footer-meta">
           <span>© <span id="year"></span> Maksim Aan</span>
         </div>
       </footer>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2" defer></script>
   </body>
 </html>

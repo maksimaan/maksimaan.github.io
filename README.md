@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
 - Twitter summary-card metadata
 
 `og:url`, the canonical link, `og:image`, and `twitter:image` use absolute
-`https://nohead13.github.io/` URLs. Update them if the site moves to another
+`https://maksimaan.github.io/` URLs. Update them if the site moves to another
 domain.
 
 ## Deploy to GitHub Pages
@@ -166,10 +166,10 @@ domain.
 The site is intended for:
 
 ```text
-https://nohead13.github.io/
+https://maksimaan.github.io/
 ```
 
-For a repository named `nohead13.github.io`:
+For a repository named `maksimaan.github.io`:
 
 1. Keep the site files at the repository root.
 2. Commit and push `index.html`, `style.css`, `script.js`, `assets/`, and
