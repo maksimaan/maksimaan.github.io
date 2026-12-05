@@ -450,7 +450,7 @@ a.event-link:focus-visible {
   border: 0;
   background: none;
   color: var(--muted);
-  opacity: 0.55;
+  opacity: 0.8;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -627,4 +627,46 @@ a.event-link:focus-visible {
   h1 {
     font-size: 1.8rem;
   }
+}
+
+/* 404 page: rink with ice resurfacer */
+.rink-wrap {
+  margin: 4px 0 18px;
+}
+
+.rink {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.notfound {
+  text-align: center;
+}
+
+.notfound .code {
+  font-size: clamp(3rem, 14vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.notfound h1 {
+  margin: 8px 0 6px;
+}
+
+.notfound p {
+  margin-bottom: 18px;
+}
+
+.doc .btn-home {
+  align-self: center;
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none !important;
 }

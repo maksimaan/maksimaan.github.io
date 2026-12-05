@@ -1,5 +1,9 @@
 const I18N = {
   en: {
+    nfTitle: "Page not found | Maksim Aan",
+    nfHeading: "This ice is being resurfaced",
+    nfText: "The page you are looking for does not exist or has moved.",
+    nfHome: "Back to home",
     privacyLink: "Privacy",
     privacyTitle: "Privacy Policy | Maksim Aan",
     back: "← Back",
@@ -18,6 +22,10 @@ const I18N = {
     thanks: "Thank you for visiting and supporting my work.",
   },
   et: {
+    nfTitle: "Lehte ei leitud | Maksim Aan",
+    nfHeading: "Siin hooldatakse praegu jääd",
+    nfText: "Otsitud lehte ei ole olemas või see on teisaldatud.",
+    nfHome: "Tagasi avalehele",
     privacyLink: "Privaatsus",
     privacyTitle: "Privaatsuspoliitika | Maksim Aan",
     back: "← Tagasi",
@@ -36,6 +44,10 @@ const I18N = {
     thanks: "Aitäh külastamast ja minu töö toetamast.",
   },
   ru: {
+    nfTitle: "Страница не найдена | Maksim Aan",
+    nfHeading: "Здесь сейчас заливают лёд",
+    nfText: "Страница не существует или была перемещена.",
+    nfHome: "На главную",
     privacyLink: "Конфиденциальность",
     privacyTitle: "Политика конфиденциальности | Maksim Aan",
     back: "← Назад",
@@ -81,9 +93,32 @@ function applyLang(lang) {
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
   });
   try { localStorage.setItem("lang", lang); } catch (e) {}
+
+  // Keep the canonical URL in step with an explicit ?lang= link (for search engines)
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical && new URLSearchParams(location.search).has("lang")) {
+    const url = new URL(canonical.href);
+    url.search = "?lang=" + lang;
+    canonical.href = url.toString();
+  }
+}
+
+function hidePastEvents() {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  document.querySelectorAll("[data-until]").forEach((el) => {
+    const until = new Date(el.dataset.until + "T23:59:59");
+    if (until < today) el.remove();
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  hidePastEvents();
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("svg.rink").forEach((svg) => svg.pauseAnimations());
+  }
+
   const yearNode = document.getElementById("year");
   if (yearNode) yearNode.textContent = new Date().getFullYear();
 

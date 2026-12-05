@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://maksimaan.github.io/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/?lang=en</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/?lang=et</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/?lang=ru</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/privacy.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/privacy.html?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/privacy.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/privacy.html?lang=en</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/privacy.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/privacy.html?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/privacy.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/privacy.html?lang=et</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/privacy.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/privacy.html?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/privacy.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://maksimaan.github.io/privacy.html?lang=ru</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maksimaan.github.io/privacy.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://maksimaan.github.io/privacy.html?lang=et" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://maksimaan.github.io/privacy.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maksimaan.github.io/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
