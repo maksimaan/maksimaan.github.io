@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- Template for assets/og-image.jpg (1200x630 link preview).
+     Rebuild: see README "Link preview image". -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="../assets/fonts.css" />
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #18181a 0%, #0c0c0d 100%);
+    color: #f2f2f0;
+    display: flex;
+    align-items: center;
+  }
+  .photo {
+    height: 630px;
+    width: 640px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    -webkit-mask-image: linear-gradient(90deg, #000 25%, rgba(0,0,0,0.85) 40%, rgba(0,0,0,0.6) 55%, rgba(0,0,0,0.35) 70%, rgba(0,0,0,0.15) 84%, transparent 100%);
+            mask-image: linear-gradient(90deg, #000 25%, rgba(0,0,0,0.85) 40%, rgba(0,0,0,0.6) 55%, rgba(0,0,0,0.35) 70%, rgba(0,0,0,0.15) 84%, transparent 100%);
+  }
+  .copy { padding: 0 40px 0 0; margin-left: -90px; position: relative; display: flex; flex-direction: column; gap: 18px; }
+  .eyebrow { font-size: 22px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #a6a6a3; }
+  h1 { margin: 0; font-size: 96px; line-height: 1; letter-spacing: -0.05em; font-weight: 700; }
+  .tagline { font-size: 30px; color: #c9c9c6; line-height: 1.35; }
+  .url { margin-top: 26px; font-size: 22px; font-weight: 600; color: #f2f2f0; opacity: 0.7; letter-spacing: 0.02em; }
+</style>
+</head>
+<body>
+  <img class="photo" src="og-photo.jpg" alt="" />
+  <div class="copy">
+    <div class="eyebrow">Photographer | Content Creator</div>
+    <h1>Maksim Aan</h1>
+    <div class="tagline">Visual stories. Real moments.<br />Timeless frames.</div>
+    <div class="url">maksimaan.github.io</div>
+  </div>
+</body>
+</html>

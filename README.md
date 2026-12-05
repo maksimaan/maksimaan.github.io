@@ -202,3 +202,15 @@ The initial design and feature request is retained in
 `.github/PROJECT_LENDING_PAGE_DOCUMENTATION.md`. It is useful as background and for
 possible future enhancements, but when it conflicts with the current HTML,
 CSS, or JavaScript, the implemented code takes priority.
+
+## Link preview image
+
+`assets/og-image.jpg` (1200×630) is the picture shown when the site link is shared
+(Telegram, Facebook, WhatsApp...). It is rendered from `tools/og-image.html`:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+  --hide-scrollbars --allow-file-access-from-files --virtual-time-budget=2000 \
+  --window-size=1200,630 --screenshot=og.png "file://$PWD/tools/og-image.html"
+sips -s format jpeg -s formatOptions 85 og.png --out assets/og-image.jpg && rm og.png
+```
