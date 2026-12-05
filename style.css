@@ -542,3 +542,89 @@ a.event-link:focus-visible {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Hero: portrait photo in original proportions, text beside it */
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(120px, 40%) 1fr;
+  grid-template-areas:
+    "photo copy"
+    "photo social";
+  align-items: end;
+  gap: 16px 22px;
+  padding: 40px 20px 20px;
+  text-align: left;
+}
+
+.profile-wrap {
+  grid-area: photo;
+  align-self: stretch;
+}
+
+.profile-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 489 / 640;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  object-fit: cover;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.hero-copy {
+  grid-area: copy;
+  align-items: flex-start;
+}
+
+.hero-actions {
+  grid-area: social;
+  justify-content: flex-start;
+  align-self: start;
+  margin-top: 0;
+  flex-wrap: wrap;
+}
+
+.hero-actions {
+  flex-wrap: nowrap;
+  gap: 6px;
+  width: 100%;
+}
+
+.hero-actions .social-link {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 44px;
+  width: auto;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 12px;
+}
+
+@media (max-width: 480px) {
+  .hero-inner {
+    grid-template-columns: 38% 1fr;
+    grid-template-areas:
+      "photo copy"
+      "social social";
+    align-items: center;
+    gap: 14px 16px;
+    padding: 36px 14px 14px;
+  }
+
+  .profile-photo {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-actions {
+    justify-content: space-between;
+  }
+
+  .hero-actions .social-link {
+    max-width: 48px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
